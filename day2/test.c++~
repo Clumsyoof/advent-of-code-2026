@@ -1,0 +1,27 @@
+#include <iostream>
+#include <fstream>
+#include <vector>
+#include <algorithm>
+
+int main(){
+  pair<char,int> array=
+    {
+      {'r',0},
+      {'o',1},
+      {'y',2},
+      {'g',3},
+      {'b',4},
+      {'v',5},
+    };
+  
+  std::fstream inputFile("numbers.txt");
+  std::vector<char> input;
+  int digits;
+
+  while(inputFile>>digits) {
+    input.push_back(digits);
+  }
+
+  inputFile.close();
+}
+
